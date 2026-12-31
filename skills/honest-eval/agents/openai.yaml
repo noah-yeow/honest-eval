@@ -1,0 +1,6 @@
+interface:
+  display_name: "Honest Eval"
+  short_description: "Anti-self-deception backtests & blind sandbox evals"
+  default_prompt: "Use $honest-eval to design or run anti-self-deception backtests and sandbox experiments (blind sandbox replay, paired historical-error TPR/TNR checks, mutation injection, or meta-evals) for AI skills, workflows, templates, guardrails, review prompts, or model/routing changes—keeping production credentials isolated and external/spend/irreversible actions dry-run only."
+policy:
+  allow_implicit_invocation: true

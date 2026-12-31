@@ -1,0 +1,6 @@
+interface:
+  display_name: "防自欺回测与实验验证 (Honest Eval ZH)"
+  short_description: "面向 AI 技能、工作流、护栏与模型切换的历史回测、盲测沙盒实验与元验证指南"
+  default_prompt: "使用 $honest-eval-zh 为 AI 技能、工作流、模板、护栏脚本、审稿提示词或模型切换设计并执行防自欺回测与沙盒实验（盲测沙盒重跑、历史真错与好稿成对 TPR/TNR 检查、突变注入实验或元验证）；严格隔离生产凭据，外发/付费/不可逆动作仅 dry-run 或安全打桩。"
+policy:
+  allow_implicit_invocation: true
